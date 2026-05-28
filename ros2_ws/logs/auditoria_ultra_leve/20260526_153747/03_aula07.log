@@ -1,0 +1,14 @@
+[INFO] [launch]: All log files can be found below /home/jrmgarcia/.ros/log/2026-05-26-15-37-56-990569-HP-jrmgarcia-182368
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [aula07_nav2_waypoints-1]: process started with pid [182389]
+[aula07_nav2_waypoints-1] [INFO] [1779820678.168692403] [aula07_nav2_waypoints]: Enviando waypoint: (0.50, 0.00)
+[aula07_nav2_waypoints-1] [INFO] [1779820680.176824756] [aula07_nav2_waypoints]: Waypoint concluido
+[aula07_nav2_waypoints-1] [INFO] [1779820680.177324886] [aula07_nav2_waypoints]: Enviando waypoint: (1.00, 0.50)
+[aula07_nav2_waypoints-1] [INFO] [1779820682.185246183] [aula07_nav2_waypoints]: Waypoint concluido
+[aula07_nav2_waypoints-1] [INFO] [1779820682.185639266] [aula07_nav2_waypoints]: Enviando waypoint: (1.00, 1.00)
+[aula07_nav2_waypoints-1] [INFO] [1779820684.194462141] [aula07_nav2_waypoints]: Waypoint concluido
+[aula07_nav2_waypoints-1] [INFO] [1779820684.194855221] [aula07_nav2_waypoints]: Enviando waypoint: (0.00, 1.00)
+[aula07_nav2_waypoints-1] [INFO] [1779820686.202916936] [aula07_nav2_waypoints]: Waypoint concluido
+[aula07_nav2_waypoints-1] [INFO] [1779820686.203401368] [aula07_nav2_waypoints]: Enviando waypoint: (0.00, 0.00)
+[aula07_nav2_waypoints-1] [INFO] [1779820688.211824992] [aula07_nav2_waypoints]: Waypoint concluido
+[INFO] [aula07_nav2_waypoints-1]: process has finished cleanly [pid 182389]

@@ -1,0 +1,32 @@
+running egg_info
+writing ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/PKG-INFO
+writing dependency_links to ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/dependency_links.txt
+writing entry points to ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/entry_points.txt
+writing requirements to ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/requires.txt
+writing top-level names to ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/top_level.txt
+reading manifest file '../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/SOURCES.txt'
+writing manifest file '../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/SOURCES.txt'
+running build
+running build_py
+warning: build_py: byte-compiling is disabled, skipping.
+
+running install
+running install_lib
+running install_data
+warning: install_lib: byte-compiling is disabled, skipping.
+
+running install_egg_info
+removing '/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/python3.12/site-packages/curso_ros2_nodes-0.1.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/python3.12/site-packages/curso_ros2_nodes-0.1.0-py3.12.egg-info
+running install_scripts
+Installing aula01_publisher script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+Installing aula01_subscriber script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+Installing aula02_servers script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+Installing aula03_parameters script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+Installing aula04_tf_broadcaster script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+Installing aula05_safety_stop script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+Installing aula06_nav2_mock_server script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+Installing aula06_nav2_primeira_meta script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+Installing aula07_nav2_waypoints script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+Installing aula08_mission_manager script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+writing list of installed files to '/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/install.log'

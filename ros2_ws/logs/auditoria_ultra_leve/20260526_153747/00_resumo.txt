@@ -1,0 +1,9 @@
+run_id=20260526_153747
+run_dir=/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/logs/auditoria_ultra_leve/20260526_153747
+mode=headless
+started_at=2026-05-26T15:37:47-03:00
+[INFO] Modo headless: mock sem janela RViz2.
+[INFO] Rodando Aula 06...
+[INFO] Rodando Aula 07...
+finished_at=2026-05-26T15:38:08-03:00
+[OK] Demonstracao concluida. Logs salvos em /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/logs/auditoria_ultra_leve/20260526_153747

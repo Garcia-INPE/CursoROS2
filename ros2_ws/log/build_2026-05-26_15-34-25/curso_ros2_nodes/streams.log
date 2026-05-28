@@ -1,0 +1,34 @@
+[1.328s] Invoking command in '/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/src/curso_ros2_nodes': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/curso_ros2_nodes build --build-base /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/build install --record /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/install.log --single-version-externally-managed install_data
+[1.768s] running egg_info
+[1.805s] writing ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/PKG-INFO
+[1.805s] writing dependency_links to ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/dependency_links.txt
+[1.806s] writing entry points to ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/entry_points.txt
+[1.806s] writing requirements to ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/requires.txt
+[1.806s] writing top-level names to ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/top_level.txt
+[1.883s] reading manifest file '../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/SOURCES.txt'
+[1.884s] writing manifest file '../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/SOURCES.txt'
+[1.884s] running build
+[1.884s] running build_py
+[1.885s] warning: build_py: byte-compiling is disabled, skipping.
+[1.885s] 
+[1.885s] running install
+[1.893s] running install_lib
+[1.930s] running install_data
+[1.931s] warning: install_lib: byte-compiling is disabled, skipping.
+[1.931s] 
+[1.931s] running install_egg_info
+[1.971s] removing '/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/python3.12/site-packages/curso_ros2_nodes-0.1.0-py3.12.egg-info' (and everything under it)
+[1.971s] Copying ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/python3.12/site-packages/curso_ros2_nodes-0.1.0-py3.12.egg-info
+[1.972s] running install_scripts
+[2.202s] Installing aula01_publisher script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+[2.202s] Installing aula01_subscriber script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+[2.202s] Installing aula02_servers script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+[2.202s] Installing aula03_parameters script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+[2.203s] Installing aula04_tf_broadcaster script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+[2.203s] Installing aula05_safety_stop script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+[2.203s] Installing aula06_nav2_mock_server script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+[2.203s] Installing aula06_nav2_primeira_meta script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+[2.203s] Installing aula07_nav2_waypoints script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+[2.203s] Installing aula08_mission_manager script to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/curso_ros2_nodes
+[2.204s] writing list of installed files to '/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/install.log'
+[2.244s] Invoked command in '/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/src/curso_ros2_nodes' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/curso_ros2_nodes build --build-base /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/build install --record /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/install.log --single-version-externally-managed install_data

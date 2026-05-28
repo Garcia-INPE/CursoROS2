@@ -1,0 +1,19 @@
+[1.378s] Invoking command in '/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/src/curso_ros2_nodes': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/curso_ros2_nodes build --build-base /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/build install --record /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/install.log --single-version-externally-managed install_data
+[1.752s] running egg_info
+[1.752s] creating ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info
+[1.783s] writing ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/PKG-INFO
+[1.784s] writing dependency_links to ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/dependency_links.txt
+[1.784s] writing entry points to ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/entry_points.txt
+[1.784s] writing requirements to ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/requires.txt
+[1.784s] writing top-level names to ../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/top_level.txt
+[1.785s] writing manifest file '../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/SOURCES.txt'
+[1.814s] reading manifest file '../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/SOURCES.txt'
+[1.815s] writing manifest file '../../build/curso_ros2_nodes/curso_ros2_nodes.egg-info/SOURCES.txt'
+[1.815s] running build
+[1.815s] running install
+[1.823s] running install_data
+[1.823s] creating /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/share/ament_index
+[1.823s] creating /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/share/ament_index/resource_index
+[1.823s] creating /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/share/ament_index/resource_index/packages
+[1.823s] error: can't copy 'resource/curso_ros2_nodes': doesn't exist or not a regular file
+[1.854s] Invoked command in '/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/src/curso_ros2_nodes' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/curso_ros2_nodes build --build-base /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/build install --record /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_nodes/install.log --single-version-externally-managed install_data

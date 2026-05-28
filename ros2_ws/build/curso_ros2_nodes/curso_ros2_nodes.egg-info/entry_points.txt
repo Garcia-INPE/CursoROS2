@@ -1,0 +1,11 @@
+[console_scripts]
+aula01_publisher = curso_ros2_nodes.aula01_pub_sub:main_publisher
+aula01_subscriber = curso_ros2_nodes.aula01_pub_sub:main_subscriber
+aula02_servers = curso_ros2_nodes.aula02_services_actions:main
+aula03_parameters = curso_ros2_nodes.aula03_parameters_logging:main
+aula04_tf_broadcaster = curso_ros2_nodes.aula04_tf_broadcaster:main
+aula05_safety_stop = curso_ros2_nodes.aula05_safety_stop:main
+aula06_nav2_mock_server = curso_ros2_nodes.aula06_nav2_action_mock_server:main
+aula06_nav2_primeira_meta = curso_ros2_nodes.aula06_nav2_primeira_meta:main
+aula07_nav2_waypoints = curso_ros2_nodes.aula07_nav2_waypoints:main
+aula08_mission_manager = curso_ros2_nodes.aula08_mission_manager:main

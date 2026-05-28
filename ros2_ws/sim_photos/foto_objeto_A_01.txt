@@ -1,0 +1,4 @@
+objeto=A
+sec=1779846973
+nanosec=740052745
+battery=27.0

@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: curso-ros2-bringup
+Version: 0.1.0
+Summary: Launch files para as aulas do curso pratico ROS2.
+Maintainer: Instrutor ROS2
+Maintainer-email: instrutor@example.com
+License: MIT

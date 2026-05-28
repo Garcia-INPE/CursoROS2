@@ -1,0 +1,7 @@
+[INFO] [launch]: All log files can be found below /home/jrmgarcia/.ros/log/2026-05-26-15-48-40-317637-HP-jrmgarcia-187616
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [aula06_nav2_primeira_meta-1]: process started with pid [187627]
+[aula06_nav2_primeira_meta-1] [INFO] [1779821321.529776538] [aula06_nav2_primeira_meta]: Aguardando action server navigate_to_pose...
+[aula06_nav2_primeira_meta-1] [INFO] [1779821321.530821599] [aula06_nav2_primeira_meta]: Enviando meta: x=1.00, y=0.00
+[aula06_nav2_primeira_meta-1] [INFO] [1779821323.545101373] [aula06_nav2_primeira_meta]: Meta concluida
+[INFO] [aula06_nav2_primeira_meta-1]: process has finished cleanly [pid 187627]

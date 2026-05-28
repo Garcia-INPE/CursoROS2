@@ -1,0 +1,27 @@
+[1.842s] Invoking command in '/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/src/curso_ros2_bringup': AMENT_PREFIX_PATH=/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes:/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_bringup:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_bringup/lib/python3.12/site-packages:/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/python3.12/site-packages:/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_bringup/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/curso_ros2_bringup build --build-base /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_bringup/build install --record /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_bringup/install.log --single-version-externally-managed install_data
+[2.450s] running egg_info
+[2.502s] writing ../../build/curso_ros2_bringup/curso_ros2_bringup.egg-info/PKG-INFO
+[2.503s] writing dependency_links to ../../build/curso_ros2_bringup/curso_ros2_bringup.egg-info/dependency_links.txt
+[2.503s] writing requirements to ../../build/curso_ros2_bringup/curso_ros2_bringup.egg-info/requires.txt
+[2.503s] writing top-level names to ../../build/curso_ros2_bringup/curso_ros2_bringup.egg-info/top_level.txt
+[2.603s] reading manifest file '../../build/curso_ros2_bringup/curso_ros2_bringup.egg-info/SOURCES.txt'
+[2.604s] writing manifest file '../../build/curso_ros2_bringup/curso_ros2_bringup.egg-info/SOURCES.txt'
+[2.604s] running build
+[2.604s] running build_py
+[2.604s] warning: build_py: byte-compiling is disabled, skipping.
+[2.605s] 
+[2.605s] running install
+[2.613s] running install_lib
+[2.665s] warning: install_lib: byte-compiling is disabled, skipping.
+[2.665s] 
+[2.666s] running install_data
+[2.666s] copying launch/ultra_leve_nav2_visual.launch.py -> /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_bringup/share/curso_ros2_bringup/launch
+[2.666s] copying launch/aula01.launch.py -> /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_bringup/share/curso_ros2_bringup/launch
+[2.666s] copying launch/aula04.launch.py -> /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_bringup/share/curso_ros2_bringup/launch
+[2.666s] copying launch/aula03.launch.py -> /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_bringup/share/curso_ros2_bringup/launch
+[2.667s] running install_egg_info
+[2.715s] removing '/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_bringup/lib/python3.12/site-packages/curso_ros2_bringup-0.1.0-py3.12.egg-info' (and everything under it)
+[2.716s] Copying ../../build/curso_ros2_bringup/curso_ros2_bringup.egg-info to /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_bringup/lib/python3.12/site-packages/curso_ros2_bringup-0.1.0-py3.12.egg-info
+[2.717s] running install_scripts
+[3.004s] writing list of installed files to '/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_bringup/install.log'
+[3.053s] Invoked command in '/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/src/curso_ros2_bringup' returned '0': AMENT_PREFIX_PATH=/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes:/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_bringup:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_bringup/lib/python3.12/site-packages:/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_nodes/lib/python3.12/site-packages:/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/install/curso_ros2_bringup/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/curso_ros2_bringup build --build-base /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_bringup/build install --record /home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/build/curso_ros2_bringup/install.log --single-version-externally-managed install_data

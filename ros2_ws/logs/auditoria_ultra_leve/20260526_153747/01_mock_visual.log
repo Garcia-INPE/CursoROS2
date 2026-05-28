@@ -1,0 +1,4 @@
+[INFO] [launch]: All log files can be found below /home/jrmgarcia/.ros/log/2026-05-26-15-37-49-677178-HP-jrmgarcia-182178
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [aula06_nav2_mock_server-1]: process started with pid [182199]
+[aula06_nav2_mock_server-1] [INFO] [1779820671.070535869] [aula06_nav2_mock_server]: Mock NavigateToPose server ativo em /navigate_to_pose

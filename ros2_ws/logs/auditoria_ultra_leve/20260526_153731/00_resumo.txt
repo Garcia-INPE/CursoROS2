@@ -1,0 +1,6 @@
+run_id=20260526_153731
+run_dir=/home/jrmgarcia/ProjDocs/Robotics/CursoROS2/ros2_ws/logs/auditoria_ultra_leve/20260526_153731
+mode=headless
+started_at=2026-05-26T15:37:31-03:00
+[ERRO] Ja existe um servidor em /navigate_to_pose.
+[ERRO] Feche o Nav2 real ou outro mock antes de rodar este script.
